@@ -9,16 +9,16 @@
     <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://ritvik-teegavarapu.com/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Weak convergence</title>
+      <title>Weak Convergence</title>
       <link>https://ritvik-teegavarapu.com/almost-surely/weak_convergence/</link>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://ritvik-teegavarapu.com/almost-surely/weak_convergence/</guid>
-      <description></description>
+      <description>&lt;p&gt;I recently watched &lt;a href=&#34;https://www.imdb.com/title/tt0254686/&#34;&gt;The Piano Teacher&lt;/a&gt; a couple of weeks ago at the recommendation of a cinephile friend of mine, which was the first introduction to French cinema. I had a loose sense of what to expect based on a &lt;a href=&#34;https://youtu.be/SNlZ1GK-6f0?si=nD1UiJBNPnxrSm6m&amp;amp;t=657&#34;&gt;certain reference&lt;/a&gt; from Arrested Development (one of my favorite shows of all time), but I certainly did not expect anything to what I felt like after watching this movie.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Supermartingales</title>
       <link>https://ritvik-teegavarapu.com/almost-surely/supermartingale/</link>
-      <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
       <guid>https://ritvik-teegavarapu.com/almost-surely/supermartingale/</guid>
       <description>&lt;p&gt;The Doomsday clock now sits at 89 seconds to midnight, and the recent wave of AI developments has shaved off at least one more. I promised myself this would be my last post on the subject, and I intend to keep that promise, but the occasion demands one more entry.&lt;/p&gt;&#xA;&lt;p&gt;I will start with some technical grounding. For all times $s \leq t$, a &lt;strong&gt;supermartingale&lt;/strong&gt; is a stochastic process satisfying the following property.&#xA;&lt;/p&gt;</description>
     </item>
@@ -48,13 +48,13 @@
       <link>https://ritvik-teegavarapu.com/mentoring/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://ritvik-teegavarapu.com/mentoring/</guid>
-      <description>&lt;blockquote&gt;&#xA;&lt;p&gt;&amp;ldquo;The delicate balance of mentoring someone is not creating them in your own image,&#xA;but giving them the opportunity to create themselves.&amp;rdquo;&#xA;— Steven Spielberg&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;p&gt;In principle, I am willing to advise undergraduate students (provided capacity) with sufficient mathematical maturity, and I am always happy to advise indirectly via email!&lt;/p&gt;&#xA;&lt;h2 id=&#34;apma-directed-reading-program&#34;&gt;APMA Directed Reading Program&lt;/h2&gt;&#xA;&lt;p&gt;For Brown undergraduates, I am happy to announce that I will be serving as a mentor in the &lt;a href=&#34;https://sites.google.com/brown.edu/apma-drp/home&#34;&gt;APMA DRP&lt;/a&gt; for both semesters in the AY 2026 - 2027. You may refer to the following topics and the linked descriptions to get more information. If you are interested, please apply through the form on the DRP website. If you are seeing this after the semester has passed, the descriptions are hopefully a useful collection of resources to learn on your own!&lt;/p&gt;</description>
+      <description>&lt;blockquote&gt;&#xA;&lt;p&gt;&amp;ldquo;The delicate balance of mentoring someone is not creating them in your own image,&#xA;but giving them the opportunity to create themselves.&amp;rdquo;&#xA;— Steven Spielberg&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;p&gt;In principle, I am willing to advise undergraduate students (provided capacity) with sufficient mathematical maturity, and I am always happy to advise indirectly via email!&lt;/p&gt;&#xA;&lt;h2 id=&#34;apma-directed-reading-program&#34;&gt;APMA Directed Reading Program&lt;/h2&gt;&#xA;&lt;p&gt;For Brown undergraduates, I am happy to announce that I will be serving as a mentor in the &lt;a href=&#34;https://sites.google.com/brown.edu/apma-drp/home&#34;&gt;APMA DRP&lt;/a&gt; for both semesters in the AY 2026 - 2027. You may refer to the following topics, and access the PDF description of the DRP by clicking the link. If you are interested, please apply through the form on the DRP website. If you are seeing this after the corresponding semester has passed, the descriptions are hopefully a useful collection of resources to learn on your own!&lt;/p&gt;</description>
     </item>
     <item>
       <title>Miscellaneous</title>
-      <link>https://ritvik-teegavarapu.com/bookshelf/</link>
+      <link>https://ritvik-teegavarapu.com/miscellaneous/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://ritvik-teegavarapu.com/bookshelf/</guid>
+      <guid>https://ritvik-teegavarapu.com/miscellaneous/</guid>
       <description>&lt;blockquote&gt;&#xA;&lt;p&gt;&amp;ldquo;Picture a wave. In the ocean. You can see it, measure it, its height, the way the sunlight refracts when it passes through. And it&amp;rsquo;s there. And you can see it, you know what it is. It&amp;rsquo;s a wave. And then it crashes in the shore and it&amp;rsquo;s gone. But the water is still there. The wave was just a different way for the water to be, for a little while. — Chidi Anagonye (The Good Place)&lt;/p&gt;</description>
     </item>
     <item>

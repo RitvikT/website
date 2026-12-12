@@ -2,7 +2,7 @@
 draft = false
 title = "Supermartingales"
 subtitle = "and why life has to be unfair."
-date = 2026-10-15
+date = 2026-09-30
 +++
 
 The Doomsday clock now sits at 89 seconds to midnight, and the recent wave of AI developments has shaved off at least one more. I promised myself this would be my last post on the subject, and I intend to keep that promise, but the occasion demands one more entry.

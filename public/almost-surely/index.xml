@@ -9,16 +9,16 @@
     <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://ritvik-teegavarapu.com/almost-surely/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Weak convergence</title>
+      <title>Weak Convergence</title>
       <link>https://ritvik-teegavarapu.com/almost-surely/weak_convergence/</link>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://ritvik-teegavarapu.com/almost-surely/weak_convergence/</guid>
-      <description></description>
+      <description>&lt;p&gt;I recently watched &lt;a href=&#34;https://www.imdb.com/title/tt0254686/&#34;&gt;The Piano Teacher&lt;/a&gt; a couple of weeks ago at the recommendation of a cinephile friend of mine, which was the first introduction to French cinema. I had a loose sense of what to expect based on a &lt;a href=&#34;https://youtu.be/SNlZ1GK-6f0?si=nD1UiJBNPnxrSm6m&amp;amp;t=657&#34;&gt;certain reference&lt;/a&gt; from Arrested Development (one of my favorite shows of all time), but I certainly did not expect anything to what I felt like after watching this movie.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Supermartingales</title>
       <link>https://ritvik-teegavarapu.com/almost-surely/supermartingale/</link>
-      <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
       <guid>https://ritvik-teegavarapu.com/almost-surely/supermartingale/</guid>
       <description>&lt;p&gt;The Doomsday clock now sits at 89 seconds to midnight, and the recent wave of AI developments has shaved off at least one more. I promised myself this would be my last post on the subject, and I intend to keep that promise, but the occasion demands one more entry.&lt;/p&gt;&#xA;&lt;p&gt;I will start with some technical grounding. For all times $s \leq t$, a &lt;strong&gt;supermartingale&lt;/strong&gt; is a stochastic process satisfying the following property.&#xA;&lt;/p&gt;</description>
     </item>
