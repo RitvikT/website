@@ -1,57 +1,31 @@
 +++
 draft = false
-title = "Bookshelf"
+title = "Miscellaneous"
 +++
 
-> "What an astonishing thing a book is... Books break the shackles of time." — Carl Sagan
+> "Picture a wave. In the ocean. You can see it, measure it, its height, the way the sunlight refracts when it passes through. And it's there. And you can see it, you know what it is. It's a wave. And then it crashes in the shore and it's gone. But the water is still there. The wave was just a different way for the water to be, for a little while. — Chidi Anagonye (The Good Place)
 
-Reading is an important skill for any academic, but mathematicians are often the subject of jokes regarding their literacy of regular books. As such, I would like to share what books I am currently reading in both the mathematical and casual world! Please feel free to send any recommendations my way.
-
----
-
-### Academic
-
-<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5em; margin: 1.5em 0;">
-<div style="text-align: center;">
-<a href="https://link.springer.com/book/10.1007/978-3-319-00227-9" target="_blank">
-<img src="https://covers.openlibrary.org/b/isbn/9783319002262-M.jpg" style="width: 90px; height: 130px; object-fit: cover; border-radius: 4px; box-shadow: 2px 4px 10px rgba(0,0,0,0.2); transition: transform 0.2s;" onmouseover="this.style.transform='translateY(-4px)'" onmouseout="this.style.transform='translateY(0)'">
-</a>
-<div style="font-size: 0.75em; margin-top: 0.4em; color: #555;">Bakry, Gentil, Ledoux</div>
-<div style="font-size: 0.7em; margin-top: 0.2em;"><span style="background: #555; color: white; padding: 2px 6px; border-radius: 10px;">Want to Read</span></div>
-</div>
-<div style="text-align: center;">
-<a href="https://link.springer.com/book/10.1007/978-3-642-14394-6" target="_blank">
-<img src="https://covers.openlibrary.org/b/isbn/9783540047582-M.jpg" style="width: 90px; height: 130px; object-fit: cover; border-radius: 4px; box-shadow: 2px 4px 10px rgba(0,0,0,0.2); transition: transform 0.2s;" onmouseover="this.style.transform='translateY(-4px)'" onmouseout="this.style.transform='translateY(0)'">
-</a>
-<div style="font-size: 0.75em; margin-top: 0.4em; color: #555;">Øksendal</div>
-<div style="font-size: 0.7em; margin-top: 0.2em;"><span style="background: #2e7d32; color: white; padding: 2px 6px; border-radius: 10px;">Reading</span></div>
-</div>
-<div style="text-align: center;">
-<a href="https://link.springer.com/book/10.1007/978-3-319-31089-3" target="_blank">
-<img src="https://covers.openlibrary.org/b/isbn/9783319310886-M.jpg" style="width: 90px; height: 130px; object-fit: cover; border-radius: 4px; box-shadow: 2px 4px 10px rgba(0,0,0,0.2); transition: transform 0.2s;" onmouseover="this.style.transform='translateY(-4px)'" onmouseout="this.style.transform='translateY(0)'">
-</a>
-<div style="font-size: 0.75em; margin-top: 0.4em; color: #555;">Le Gall</div>
-<div style="font-size: 0.7em; margin-top: 0.2em;"><span style="background: #2e7d32; color: white; padding: 2px 6px; border-radius: 10px;">Reading</span></div>
-</div>
-</div>
+To be a more well-rounded human being, I have been intentional with carving time away from math to explore different hobbies, which I discuss below. I hope to expand on this list as time goes on, but maybe AI will subsume all of these "trivialities" in the next decade. Here's to hoping!
 
 ---
 
-### Non-Academic
+## Sudoku
+This may be an old's man sport, but you have never experienced calm (or conversly, rage) like sitting in bed Friday evening while Ella Fitzgerald plays in the background and you have spent an hour on a single puzzle with only 2 new squares to show for it. 
 
-<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5em; margin: 1.5em 0;">
-<div style="text-align: center;">
-<a href="https://www.amazon.com/Crime-Punishment-Fyodor-Dostoevsky/dp/0486415872" target="_blank">
-<img src="https://covers.openlibrary.org/b/isbn/0486415872-M.jpg" style="width: 90px; height: 130px; object-fit: cover; border-radius: 4px; box-shadow: 2px 4px 10px rgba(0,0,0,0.2); transition: transform 0.2s;" onmouseover="this.style.transform='translateY(-4px)'" onmouseout="this.style.transform='translateY(0)'">
-</a>
-<div style="font-size: 0.75em; margin-top: 0.4em; color: #555;">Dostoevsky</div>
-<div style="font-size: 0.7em; margin-top: 0.2em;"><span style="background: #2e7d32; color: white; padding: 2px 6px; border-radius: 10px;">Reading</span></div>
-</div>
-<div style="text-align: center;">
-<a href="https://www.amazon.com/East-Eden-John-Steinbeck/dp/0142000671" target="_blank">
-<img src="https://covers.openlibrary.org/b/isbn/9780142000670-M.jpg" style="width: 90px; height: 130px; object-fit: cover; border-radius: 4px; box-shadow: 2px 4px 10px rgba(0,0,0,0.2); transition: transform 0.2s;" onmouseover="this.style.transform='translateY(-4px)'" onmouseout="this.style.transform='translateY(0)'">
-</a>
-<div style="font-size: 0.75em; margin-top: 0.4em; color: #555;">Steinbeck</div>
-<div style="font-size: 0.7em; margin-top: 0.2em;"><span style="background: #555; color: white; padding: 2px 6px; border-radius: 10px;">Want to Read</span></div>
-</div>
-</div>
+This is all to say, I really enjoy playing Sudoku. I regularly use [Sudoku Coach](https://sudoku.coach/en/learn/rules) and learned a lot of the standard techniques from this [fantastic playlist](https://www.youtube.com/watch?v=Kvn93z1KYVY&list=PLzg42yqvfiLKESOIrp-NlQ-lgvtuwO5JE&index=1).
+
+---
+
+## Media
+As a kid, I watched a decent amount of movies, but never really walked away with the intended emotions that media is supposed to invoke. As a maturing adult, I have been interested in deeply exploring this side of my brain. See the following catalogs of a subset of the movies, TV shows, and books I have read in recent memory.
+- **Movies** — [LetterBoxd](https://letterboxd.com/rteegava/) 
+- **TV Shows** — [Serializd](https://www.serializd.com/user/rteegava/profile)
+- **Books** — [Literal](https://literal.club/rteegava)
+
+I am always happy to accept recommendations to refine my quite bland taste! 
+
+--- 
+
+## Travel Map
+I love to travel, and want to make it a hobby of mine as I venture further into academia (but also for fun vacations). Here is a comprehensive map of my travel destinations, both globally and in the United States. If you have any recommendations, please let me know! 
+<iframe src="/map.html" width="100%" height="480" style="border: none; border-radius: 8px;"></iframe>

@@ -6,7 +6,9 @@ title = 'Publications'
 > "A mathematician, like a painter or a poet, is a maker of patterns."
 > — G.H. Hardy
 
-Authors listed alphabetically unless otherwise noted with (†).
+I am thankful to have so many wonderful collaborators, whom I have learnt so much from not only in the art  of doing principled mathematical work but also (arguably more important) writing compelling story-driven papers. 
+
+Authors are listed alphabetically (as is customary in mathematics) unless otherwise notated with (†).  
 
 ---
 
@@ -30,7 +32,7 @@ Authors listed alphabetically unless otherwise noted with (†).
 
 <div style="margin-bottom: 1.5em;">
 <div><b>Deployment of STACK in a Large Undergraduate Differential Equations Course<sup>†</sup></b></div>
-<div><b>Ritvik Teegavarapu</b>, Franca Hoffmann, Jinghao Cao, Joe Champion, Emmaculate Odhiambo</div>
+<div><b>Ritvik Teegavarapu</b>, Emmaculate Odhiambo, Joe Champion, Jinghao Cao, Franca Hoffmann,  </div>
 <div style="color: #888; font-size: 0.9em; font-style: italic;">International Journal of Mathematical Education in Science and Technology, to appear, Apr. 2027</div>
 <div style="font-size: 0.9em;"><a href="https://stack-assessment.org/CaseStudies/2026/Introducing_STACK_to_Caltech/">case study</a></div>
 </div>

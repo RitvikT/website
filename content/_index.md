@@ -18,9 +18,3 @@ Outside of academics, I am incredibly passionate about teaching and mentoring, w
 - **April 12, 2026** — I have been awarded the [NSF GRFP](https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program) fellowship to support my Ph.D.! 
 - **March 17, 2026** — I am thrilled to have accepted an offer to begin my Ph.D studies at Brown University in applied probability theory under the supervision of Kavita Ramanan!
 
---- 
-
-## Travel Map
-
-I love to travel, and want to make it a hobby of mine as I venture further into academia. Here is a comprehensive map of my travel destinations, both globally and in the United States. If you have any recommendations, please let me know! 
-<iframe src="/map.html" width="100%" height="480" style="border: none; border-radius: 8px;"></iframe>

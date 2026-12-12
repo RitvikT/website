@@ -6,7 +6,9 @@ title = 'Presentations'
 > "If you can't explain it simply, you don't understand it well enough." 
 > — Richard Feynman
 
-<!-- If you are at any of these future conferences, please say hello and I would love to chat!
+Most of the fun of being an academic is traveling and convincing other people to believe in your work. If you see me at any future conferences, please say hello and I would love to chat!
+
+<!-- 
 
 ## Upcoming
 

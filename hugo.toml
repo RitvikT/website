@@ -67,14 +67,8 @@ theme = "hugo-xmin"
 [[menu.main]]
   name = "Miscellaneous"
   identifier = "misc"
-  url = "#"
-  weight = 5
-
-[[menu.main]]
-  name = "Bookshelf"
-  parent = "misc"
   url = "/bookshelf/"
-  weight = 1
+  weight = 5
 
 [[menu.main]]
   name = "Blog"

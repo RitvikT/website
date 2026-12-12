@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Supermartingales | Ritvik Teegavarapu</title>
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/fonts.css" />
+    <link rel="stylesheet" href="/css/custom.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body, {
+    delimiters: [
+      {left: '$$', right: '$$', display: true},
+      {left: '$', right: '$', display: false}
+    ]
+  });"></script>
+<link rel="stylesheet" href="/css/custom.css">
+  </head>
+
+  <body>
+    <nav>
+    <ul class="menu">
+  
+  <li>
+    <a href="/">Home</a>
+    
+  </li>
+  
+  <li class="has-dropdown">
+    <a href="/research/">Research</a>
+    
+    <ul class="dropdown">
+      
+      <li><a href="/publications/">Publications</a></li>
+      
+      <li><a href="/presentations/">Presentations</a></li>
+      
+    </ul>
+    
+  </li>
+  
+  <li class="has-dropdown">
+    <a href="/teaching/">Teaching</a>
+    
+    <ul class="dropdown">
+      
+      <li><a href="/mentoring/">Mentoring</a></li>
+      
+      <li><a href="/outreach/">Outreach</a></li>
+      
+    </ul>
+    
+  </li>
+  
+  <li>
+    <a href="/awards/">Awards</a>
+    
+  </li>
+  
+  <li class="has-dropdown">
+    <a href="/bookshelf/">Miscellaneous</a>
+    
+    <ul class="dropdown">
+      
+      <li><a href="/almost-surely/">Blog</a></li>
+      
+    </ul>
+    
+  </li>
+  
+  <li>
+    <a href="/cv/">CV</a>
+    
+  </li>
+  
+  </ul>
+    <hr/>
+    </nav>
+
+
+<h1>Supermartingales</h1>
+
+
+<main>
+<p>The Doomsday clock now sits at 89 seconds to midnight, and the recent wave of AI developments has shaved off at least one more. I promised myself this would be my last post on the subject, and I intend to keep that promise, but the occasion demands one more entry.</p>
+<p>I will start with some technical grounding. For all times $s \leq t$, a <strong>supermartingale</strong> is a stochastic process satisfying the following property.
+</p>
+$$\mathbb{E}[X_t \mid \{X_{\tau}\}_{\tau \leq s}] \leq X_s$$<p>
+Intuitively, the expected future state of the process is no greater than its present state, so things tend to get worse over time, or at best stay the same. A martingale is the fair version of this, wherein the expected future equals the present value. You might be asking why I am talking about this, other than some inane connection to me being a probabilist.</p>
+<p>About a month ago, a preprint claiming a solution to the Navier-Stokes existence and smoothness problem, one of the seven Millennium Prize Problems, began circulating, with the authors crediting a significant portion of the proof search to an AI system. The mathematical community&rsquo;s reaction was, to put it charitably, uneven. Some saw it as the dawn of a new era (Math 2.0), while others reacted with what I can only describe as existential fury. If a machine can crack Navier-Stokes, what exactly are we doing here?</p>
+<p>I think this emotion is revealing, as the anger is not really about the proof: nobody is upset that Navier-Stokes might be solved, that would be wonderful and most likely useless since we have numerically solved Navier-Stokes reliably to run most of modern aeronautics on it for decades alread. The anger is about <em>credit</em>, and credit is only precious if you have decided that mathematics is fundamentally a competition for it. If we follow that logic, then it must be that if your identity is tied to being the one who produces the result, then your expected future self-worth (conditioned on AI getting strictly better) is itself a supermartingale, and can only go down.</p>
+<p>This framing, once again, contains a hidden assumption I argued against in my last post: that a mathematician&rsquo;s value is their output. If we instead reject that premise, then the question is no longer &ldquo;did a human prove it?&rdquo; but &ldquo;do we now understand it?&rdquo; It seems to me that older mathematicians have forgotten the slow, personal, and often maddening process of internalizing <em>why</em> something is true, which is not something a model can do for you.</p>
+<p>The honest conclusion I keep arriving at in the AI discourse is that it is just another occasionally useful, occasionally impressive tool, but never a threat to the thing I actually care about mathematics for. More broadly, life also retains this supermartingale property from the original point of view I mentioned. Things tend not to improve on their own by way of entropy wins, an example of which being Millennium problems getting solved by machines. The process is unfair by construction, and no amount of productivity changes that.</p>
+<p>But this is precisely why the premise that our worth is our output is so dangerous. If the game is rigged, optimizing your score is a losing strategy from the start. The optional stopping theorem tells us that a supermartingale stopped at the right time has a perfectly controlled expected value. I think then that the only honest response to all of this is not to beat the unfairness, but to choose deliberately when to stop letting it be the thing you measure yourself by. Once you accept that the game is rigged, you are free to play it for the right reasons.</p>
+
+</main>
+
+  <footer>
+  <a href="https://www.linkedin.com/in/ritvik-teegavarapu-86666941b/">LinkedIn</a> |
+<a href="https://scholar.google.com/citations?user=a-l7BDcAAAAJ&hl=en">Google Scholar</a> |
+<a href="https://github.com/RitvikT">GitHub</a> |
+<a href="mailto:ritvik_teegavarapu@brown.edu">Email</a>
+  
+  <hr/>
+  © 2026 Ritvik Teegavarapu
+  
+  </footer>
+  </body>
+</html>

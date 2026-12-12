@@ -1,7 +1,7 @@
 +++
 draft = false
 title = "Normally Distributed"
-subtitle = "and why being normal is alright."
+subtitle = "and why being average is alright."
 date = 2026-07-01
 +++
 

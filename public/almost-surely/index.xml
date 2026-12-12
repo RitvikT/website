@@ -6,14 +6,21 @@
     <description>Recent content in Almost Surely on Ritvik Teegavarapu</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://ritvik-teegavarapu.com/almost-surely/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Weak convergence</title>
+      <link>https://ritvik-teegavarapu.com/almost-surely/weak_convergence/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://ritvik-teegavarapu.com/almost-surely/weak_convergence/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Supermartingales</title>
       <link>https://ritvik-teegavarapu.com/almost-surely/supermartingale/</link>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
       <guid>https://ritvik-teegavarapu.com/almost-surely/supermartingale/</guid>
-      <description>&lt;p&gt;The Doomsday clock now sits at 89 seconds to midnight, and the recent wave of AI developments has shaved off at least one more. I promised myself this would be my last post on the subject, and I intend to keep that promise — but the occasion demands one more entry.&lt;/p&gt;&#xA;&lt;p&gt;I will start with some technical grounding. For all times $s \leq t$, a &lt;strong&gt;supermartingale&lt;/strong&gt; is a stochastic process satisfying&#xA;&lt;/p&gt;</description>
+      <description>&lt;p&gt;The Doomsday clock now sits at 89 seconds to midnight, and the recent wave of AI developments has shaved off at least one more. I promised myself this would be my last post on the subject, and I intend to keep that promise, but the occasion demands one more entry.&lt;/p&gt;&#xA;&lt;p&gt;I will start with some technical grounding. For all times $s \leq t$, a &lt;strong&gt;supermartingale&lt;/strong&gt; is a stochastic process satisfying the following property.&#xA;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Normally Distributed</title>
