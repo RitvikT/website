@@ -4,7 +4,7 @@ title = 'Research'
 +++
 
 > "I regard as quite useless the reading of large treatises of pure analysis: too large a number of methods pass at once before the eyes. It is in the works of applications that one must study them; one judges their ability there and one apprises the manner of making use of them."
-> — J.-L. Lagrange
+> — J.L. Lagrange
 
 My research interests lie at the interface of partial differential equations (PDEs) and probability, with a focus on **interacting particle systems (IPS)**. A central theme of my research is understanding how microscopic interactions give rise to macroscopic behavior and, conversely, how these interactions can be designed to produce desired collective dynamics. I investigate these questions from two complementary perspectives: the design of particle-based algorithms for optimization and sampling, and the analysis of interacting stochastic systems on sparse networks.
 

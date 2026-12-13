@@ -35,8 +35,7 @@ For Brown undergraduates, I am happy to announce that I will be serving as a men
 </div>
 
 ## Undergraduate Research
-I am broadly interested in exploring two directions to work with highly interested undergraduates on two topics: 
-- **Filtering on Graphs**: Suppose each vertex of a graph has a hidden state that changes randomly over time, and we obtain noisy measurements of a few vertices. How do the geometric and combinatorial properties of a graph affect the accuracy of filtering and prediction for a stochastic process evolving on that graph?
-- **Metastability and Survival Conditioning**: Consider a stochastic system that moves between several metastable states through rare transitions, with the possibility of extinction. How do competing transition and extinction time scales influence the long-term behavior of the system, particularly when conditioned on survival? Can we characterize how the dominant metastable states change over time?
+I am broadly interested in exploring the following direction(s) to work on with highly motivated undergraduates: 
+- **Filtering on Graphs**: Suppose each vertex of a graph has a hidden state that changes randomly over time, and we obtain noisy measurements of a few vertices. How do the topological and combinatorial properties of a graph affect the accuracy of filtering and prediction for a stochastic process evolving on that graph?
 
-For any projects, I expect students to have a strong background in upper-level probability theory/linear algebra, some exposure to real analysis, and coding background in `Python`, `MATLAB`, or comparable scientific programming language. Please reach out if you are interested!
+For any projects, I expect students to have a strong background in upper-level probability theory/linear algebra, some exposure to real analysis, and coding experience in `Python`, `MATLAB`, or comparable scientific programming language. Please reach out if you are interested!

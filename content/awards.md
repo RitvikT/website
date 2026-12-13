@@ -6,7 +6,7 @@ title = 'Awards'
 > "Try not to become a man of success, but rather try to become a man of value."
 > — Albert Einstein
 
-I would be nowhere without all of my advisors' and mentors' support along the way, and this award is attributed as much to them as it is to me. 
+I would be nowhere without all of my advisors' and mentors' support along the way, and these awards are attributed to them as much as they are to me. The descriptions of the awards are linked when possible and relevant.
 
 ---
 

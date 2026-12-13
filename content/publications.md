@@ -8,7 +8,7 @@ title = 'Publications'
 
 I am thankful to have so many wonderful collaborators, whom I have learnt so much from not only in the art  of doing principled mathematical work but also (arguably more important) writing compelling story-driven papers. 
 
-Authors are listed alphabetically (as is customary in mathematics) unless otherwise notated with (†).  
+Authors are listed in alphabetical order (as is customary in mathematics) unless otherwise notated with (†), in which case it is by contribution order.  
 
 ---
 

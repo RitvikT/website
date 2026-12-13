@@ -5,7 +5,7 @@ title = "Miscellaneous"
 
 > "Picture a wave. In the ocean. You can see it, measure it, its height, the way the sunlight refracts when it passes through. And it's there. And you can see it, you know what it is. It's a wave. And then it crashes in the shore and it's gone. But the water is still there. The wave was just a different way for the water to be, for a little while. — Chidi Anagonye (The Good Place)
 
-To be a more well-rounded human being, I have been intentional with carving time away from math to explore different hobbies, which I discuss below. I hope to expand on this list as time goes on, but maybe AI will subsume all of these "trivialities" in the next decade. Here's to hoping!
+To be a more well-rounded human being, I have been intentional with carving time away from math to explore some equally nerdy hobbies. I hope to expand on this list as time goes on, but maybe AI will subsume all of these "trivialities" in the next decade. Here's to hoping!
 
 ---
 
@@ -17,7 +17,7 @@ This is all to say, I really enjoy playing Sudoku. I regularly use [Sudoku Coach
 ---
 
 ## Media
-As a kid, I watched a decent amount of movies, but never really walked away with the intended emotions that media is supposed to invoke. As a maturing adult, I have been interested in deeply exploring this side of my brain. See the following catalogs of a subset of the movies, TV shows, and books I have read in recent memory.
+As a kid, I consumed a decent amount of movies, TV, and books, but never walked away with the intended emotions that media is supposed to invoke. As a maturing adult, I have been interested in deeply exploring this side of my brain. I have linked the following catalogs of a subset of the movies, TV shows, and books I have read in recent memory.
 - **Movies** — [LetterBoxd](https://letterboxd.com/rteegava/) 
 - **TV Shows** — [Serializd](https://www.serializd.com/user/rteegava/profile)
 - **Books** — [Literal](https://literal.club/rteegava)
