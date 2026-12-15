@@ -31,8 +31,8 @@ Authors are listed in alphabetical order (as is customary in mathematics) unless
 ### Journal Papers
 
 <div style="margin-bottom: 1.5em;">
-<div><b>Deployment of STACK in a Large Undergraduate Differential Equations Course<sup>†</sup></b></div>
-<div><b>Ritvik Teegavarapu</b>, Emmaculate Odhiambo, Joe Champion, Jinghao Cao, Franca Hoffmann,  </div>
+<div><b>Evaluating the Learning Impact of STACK Online Practice in Undergraduate Applied Mathematics<sup>†</sup></b></div>
+<div><b>Ritvik Teegavarapu</b>, Emmaculate Odhiambo, Joe Champion, Franca Hoffmann, Jinghao Cao </div>
 <div style="color: #888; font-size: 0.9em; font-style: italic;">International Journal of Mathematical Education in Science and Technology, to appear, Apr. 2027</div>
 <div style="font-size: 0.9em;"><a href="https://stack-assessment.org/CaseStudies/2026/Introducing_STACK_to_Caltech/">case study</a></div>
 </div>
